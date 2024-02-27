@@ -1,0 +1,3 @@
+This lab really helped me learn how to connect networks to each other and that the gateways of PCs are the IP of their respective router. Also, using RIP settings was cool despite not knowing their purpose, but I do know that the 192.168.1.0 IP network is needed to establish a genuine connection between routers and to allow PCs of separate networks to connect to each other too
+
+Overall I just learned more about networks and this will help me in the long run
