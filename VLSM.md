@@ -1,0 +1,3 @@
+It was an interesting project to be honest. It did make connecting everything seem easier and I guess I did learn about making tables for all the IP addresses that goes on each router subnet.
+
+I was able to get computers to connect in their own routers, but I couldn't for the life of me figure out a way to make a connection from 1 side of the router to the other side. I tried using static routes and setting the RIP v2 in the CLI, but I couldn't make it work. I may have messed something up with some of the computers because of the amount of times I changed the IP configuration on them
