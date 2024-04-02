@@ -1,0 +1,1 @@
+In this lab, I learned how to connect routers using RIP. Basically, the command is "network 19.168.x.x" and you add any networks that are connected to the router you're working on. Very easy to learn lab and much easier to understand then static
