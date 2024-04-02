@@ -1,0 +1,1 @@
+In this lab, I learned how to use Static routing. I would open a router and use the CLI in the Static setting and type "ip route 192.168.x.x 255.255.x.x 10.10.x.x". IT was a little confusing to understand which network I would have to route to using what network, but I eventually figured it out. Pretty easy lab
