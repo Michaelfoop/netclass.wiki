@@ -1,0 +1,3 @@
+In this lab, I learned how to connect types of PCs to each other using VLANs. First I added "10 ENG, 20 MKT, 30 ACT" to every switch's VLAN database. Next, I went through each fast ethernet cable and assigned one each to either ENG, MKT, and ACT through the Access port. After, I went into the GigaBit cable of each switch and assigned each to Trunk port. Last, I made a unique address for all 9 computers and connected them. 
+
+The ones in the same VLAN were able to ping each other, but ones in different VLANs weren't able to ping each other
